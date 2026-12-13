@@ -23,11 +23,11 @@
 #! subversion=0
 #! format=ts
 #! charset=UTF-8
-#! entries=125527
+#! entries=125576
 #! publisher=MDBG
 #! license=https://creativecommons.org/licenses/by-sa/4.0/
-#! date=2026-12-05T08:26:49Z
-#! time=1796459209
+#! date=2026-12-12T23:31:50Z
+#! time=1797118310
 110 110 [yao1 yao1 ling2] /the emergency number for law enforcement in Mainland China and Taiwan/
 119 119 [yao1 yao1 jiu3] /the emergency number for firefighting services in Mainland China/
 11區 11区 [11 Qu1] /(ACG) Japan (from the anime "Code Geass", in which Japan was renamed Area 11)/
@@ -2360,6 +2360,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 不吝珠玉 不吝珠玉 [bu4 lin4 zhu1 yu4] /(idiom) (courteous) please give me your frank opinion; your criticism will be most valuable/
 不吝賜教 不吝赐教 [bu4 lin4 ci4 jiao4] /to be so kind as to enlighten me/
 不含糊 不含糊 [bu4 han2 hu5] /unambiguous/unequivocal/explicit/prudent/cautious/not negligent/unafraid/unhesitating/really good/extraordinary/
+不告而別 不告而别 [bu4 gao4 er2 bie2] /to leave without saying goodbye/
 不周 不周 [bu4 zhou1] /not satisfactory/thoughtless/inconsiderate/
 不周山 不周山 [Bu4 zhou1 Shan1] /Buzhou Mountain, a mountain from Chinese legend/
 不周延 不周延 [bu4 zhou1 yan2] /undistributed/
@@ -2498,7 +2499,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 不忿 不忿 [bu4 fen4] /unsatisfied/unconvinced/indignant/
 不怎麼 不怎么 [bu4 zen3 me5] /not very/not particularly/
 不怎麼樣 不怎么样 [bu4 zen3 me5 yang4] /not up to much/very indifferent/nothing great about it/nothing good to be said about it/
-不怒而威 不怒而威 [bu4 nu4 er2 wei1] /(idiom) to have an aura of authority; to have a commanding presence/
+不怒而威 不怒而威 [bu4 nu4 er2 wei1] /see 不怒自威[bu4 nu4 zi4 wei1]/
+不怒自威 不怒自威 [bu4 nu4 zi4 wei1] /(idiom) to have an aura of authority; to have a commanding presence/
 不怕 不怕 [bu4 pa4] /fearless/not worried (by setbacks or difficulties)/even if/even though/
 不怕一萬，就怕萬一 不怕一万，就怕万一 [bu4 pa4 yi1 wan4 , jiu4 pa4 wan4 yi1] /better to be safe than sorry (proverb)/to be prepared just in case/
 不怕不識貨，只怕貨比貨 不怕不识货，只怕货比货 [bu4 pa4 bu4 shi2 huo4 , zhi3 pa4 huo4 bi3 huo4] /lit. don't worry about not knowing goods, but about comparing them (proverb)/fig. goods' (or person's) true value can only be determined through comparison/
@@ -2938,7 +2940,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 不輟 不辍 [bu4 chuo4] /incessant/relentless/
 不辨菽麥 不辨菽麦 [bu4 bian4 shu1 mai4] /lit. cannot tell beans from wheat (idiom); fig. ignorant of practical matters/
 不辭勞苦 不辞劳苦 [bu4 ci2 lao2 ku3] /to spare no effort/
-不辭而別 不辞而别 [bu4 ci2 er2 bie2] /to leave without saying good-bye/
+不辭而別 不辞而别 [bu4 ci2 er2 bie2] /(idiom) to leave without saying goodbye/
 不辭辛苦 不辞辛苦 [bu4 ci2 xin1 ku3] /to make nothing of hardships/
 不近人情 不近人情 [bu4 jin4 ren2 qing2] /(idiom) not amenable to reason; unreasonable/
 不迭 不迭 [bu4 die2] /cannot cope/find it too much/incessantly/
@@ -4211,6 +4213,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 乘勝 乘胜 [cheng2 sheng4] /to follow up a victory/to pursue retreating enemy/
 乘勝追擊 乘胜追击 [cheng2 sheng4 zhui1 ji1] /to follow up a victory and press home the attack/to pursue retreating enemy/
 乘勢 乘势 [cheng2 shi4] /to seize the opportunity/to strike while the iron is hot/
+乘員 乘员 [cheng2 yuan2] /crew member; passenger/
 乘坐 乘坐 [cheng2 zuo4] /to take (a ship, plane etc); to ride (in a train or other vehicle)/
 乘堅策肥 乘坚策肥 [cheng2 jian1 ce4 fei2] /to live in luxury/lit. to ride a solid carriage pulled by fat horses/
 乘客 乘客 [cheng2 ke4] /passenger/
@@ -5735,6 +5738,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 人困馬乏 人困马乏 [ren2 kun4 ma3 fa2] /riders tired and horses weary (idiom)/worn out/exhausted/spent/fatigued/
 人在江湖，身不由己 人在江湖，身不由己 [ren2 zai4 jiang1 hu2 , shen1 bu4 you2 ji3] /(proverb) you can't always do as you like; one has to compromise in this world/
 人均 人均 [ren2 jun1] /per capita; averaged per person/
+人堆 人堆 [ren2 dui1] /crowd of people/
 人士 人士 [ren2 shi4] /person/figure/public figure/
 人壽 人寿 [ren2 shou4] /human lifespan/life insurance (abbr. for 人壽保險|人寿保险[ren2 shou4 bao3 xian3])/
 人壽保險 人寿保险 [ren2 shou4 bao3 xian3] /life insurance/
@@ -7519,6 +7523,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 作踐 作践 [zuo4 jian4] /to ill-use/to humiliate/to degrade/to ruin/also pr. [zuo2 jian4]/
 作輟 作辍 [zuo4 chuo4] /now working, now stopping/
 作陪 作陪 [zuo4 pei2] /to attend (a banquet etc) to keep a chief guest company/
+作響 作响 [zuo4 xiang3] /to make a sound/
 作風 作风 [zuo4 feng1] /style/style of work/way/
 作風正派 作风正派 [zuo4 feng1 zheng4 pai4] /to be honest and upright/to have moral integrity/
 作馬 作马 [zuo4 ma3] /sawhorse/
@@ -8225,6 +8230,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 保語 保语 [Bao3 yu3] /Bulgarian language/
 保證 保证 [bao3 zheng4] /guarantee/to guarantee/to ensure/to safeguard/to pledge/CL:個|个[ge4]/
 保證人 保证人 [bao3 zheng4 ren2] /guarantor/bailor/
+保證書 保证书 [bao3 zheng4 shu1] /letter of guarantee/
 保證金 保证金 [bao3 zheng4 jin1] /earnest money/cash deposit/bail/margin (in derivative trading)/
 保護 保护 [bao3 hu4] /to protect/to defend/to safeguard/protection/CL:種|种[zhong3]/
 保護主義 保护主义 [bao3 hu4 zhu3 yi4] /protectionism/
@@ -12782,6 +12788,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 冷凍 冷冻 [leng3 dong4] /to freeze (food etc)/(of weather) freezing/
 冷凍庫 冷冻库 [leng3 dong4 ku4] /freezer room/
 冷凍櫃 冷冻柜 [leng3 dong4 gui4] /freezer/
+冷凝 冷凝 [leng3 ning2] /(of vapor) to cool down and condense/
 冷切 冷切 [leng3 qie4] /cold cuts/
 冷卻 冷却 [leng3 que4] /(lit. and fig.) to cool/
 冷卻劑 冷却剂 [leng3 que4 ji4] /coolant/
@@ -13851,6 +13858,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 刑訊 刑讯 [xing2 xun4] /interrogation under torture/inquisition/
 刑訴法 刑诉法 [xing2 su4 fa3] /criminal procedure/abbr. for 刑事訴訟法|刑事诉讼法/
 刑警 刑警 [xing2 jing3] /criminal police (abbr. for 刑事警察[xing2 shi4 jing3 cha2])/
+刑責 刑责 [xing2 ze2] /criminal liability (abbr. for 刑事責任|刑事责任[xing2 shi4 ze2 ren4])/
 刑辱 刑辱 [xing2 ru3] /to humiliate by torture/
 刑部 刑部 [Xing2 bu4] /Ministry of Justice (in imperial China)/
 划 划 [hua2] /to row/to paddle/profitable/worth (the effort)/it pays (to do sth)/
@@ -15336,7 +15344,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 加油 加油 [jia1 you2] /to add oil; to top up with gas; to refuel/to accelerate; to step on the gas/(fig.) to make an extra effort; to cheer sb on/
 加油工 加油工 [jia1 you2 gong1] /gas station attendant/
 加油槍 加油枪 [jia1 you2 qiang1] /fuel nozzle/
-加油添醋 加油添醋 [jia1 you2 tian1 cu4] /to add interest (to a story)/to sex up/
+加油添醋 加油添醋 [jia1 you2 tian1 cu4] /see 添油加醋[tian1 you2 jia1 cu4]/
 加油站 加油站 [jia1 you2 zhan4] /gas station/
 加法 加法 [jia1 fa3] /addition/
 加注 加注 [jia1 zhu4] /to increase a bet; to raise (in poker); to raise the stakes/to add; to pour in/variant of 加註|加注[jia1 zhu4]/
@@ -16725,6 +16733,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 千差萬別 千差万别 [qian1 cha1 wan4 bie2] /(idiom) extremely diverse/to vary greatly/
 千帕 千帕 [qian1 pa4] /kilopascal (kPa, unit of pressure)/
 千年 千年 [qian1 nian2] /millennium/
+千年殺 千年杀 [qian1 nian2 sha1] /prank involving poking sb sharply in the anus from behind (name popularized by the manga and anime series "Naruto")/
 千恩萬謝 千恩万谢 [qian1 en1 wan4 xie4] /(idiom) to thank profusely; to express deep gratitude/
 千慮一失 千虑一失 [qian1 lu:4 yi1 shi1] /reflect a thousand times and you can still make a mistake (idiom); to err is human/
 千慮一得 千虑一得 [qian1 lu:4 yi1 de2] /a thousand tries leads to one success (idiom, humble expr.); Even without any notable ability on my part, I may still get it right sometimes by good luck./
@@ -19360,7 +19369,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 可體 可体 [ke3 ti3] /well-fitting (of clothes)/
 可麗露 可丽露 [ke3 li4 lu4] /canelé (a French pastry) (Tw)/
 可麗餅 可丽饼 [ke3 li4 bing3] /crêpe (loanword)/
-台 台 [Tai2] /Taiwan (abbr.)/surname Tai/
+台 台 [Tai2] /abbr. for 臺灣|台湾[Tai2 wan1]/surname Tai/
 台 台 [tai1] /used in place names/
 台 台 [tai2] /(classical) you (in letters)/variant of 臺|台[tai2]/
 台下 台下 [tai2 xia4] /off the stage/in the audience/
@@ -23019,7 +23028,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 嗃 嗃 [he4] /scold with severity/
 嗄 嗄 [a2] /variant of 啊[a2]/
 嗄 嗄 [sha4] /hoarse/
-嗅 嗅 [xiu4] /to smell/to sniff/to nose/
+嗅 嗅 [xiu4] /to smell (sth); to sniff/
 嗅探 嗅探 [xiu4 tan4] /to sniff (in order to find sth)/
 嗅探犬 嗅探犬 [xiu4 tan4 quan3] /sniffer dog/
 嗅球 嗅球 [xiu4 qiu2] /olfactory bulb (anatomy)/
@@ -23168,7 +23177,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 嘆口氣 叹口气 [tan4 kou3 qi4] /to sigh/
 嘆息 叹息 [tan4 xi1] /to sigh; to gasp (in admiration)/
 嘆惜 叹惜 [tan4 xi1] /sigh of regret/
-嘆服 叹服 [tan4 fu2] /(to gasp) with admiration/
+嘆服 叹服 [tan4 fu2] /to admire greatly; to be deeply impressed/
 嘆氣 叹气 [tan4 qi4] /to sigh/to heave a sigh/
 嘆為觀止 叹为观止 [tan4 wei2 guan1 zhi3] /(idiom) to gasp in amazement/to acclaim as the peak of perfection/
 嘆號 叹号 [tan4 hao4] /exclamation point; exclamation mark (!)/
@@ -24667,6 +24676,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 圓口綱脊椎動物 圆口纲脊椎动物 [yuan2 kou3 gang1 ji3 zhui1 dong4 wu4] /cyclostome (marine biology)/
 圓周 圆周 [yuan2 zhou1] /circumference; circle/
 圓周率 圆周率 [yuan2 zhou1 lu:4] /(math.) the ratio of the circumference of a circle to its diameter (π)/
+圓周運動 圆周运动 [yuan2 zhou1 yun4 dong4] /(physics) circular motion/
 圓圈 圆圈 [yuan2 quan1] /circle/
 圓場 圆场 [yuan2 chang3] /to mediate/to broker a compromise/
 圓夢 圆梦 [yuan2 meng4] /to fulfill one's dream/(divination) to predict the future by interpreting a dream/oneiromancy/
@@ -25018,7 +25028,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 在此之前 在此之前 [zai4 ci3 zhi1 qian2] /before that/beforehand/previously/
 在此之後 在此之后 [zai4 ci3 zhi1 hou4] /after this/afterwards/next/
 在此之際 在此之际 [zai4 ci3 zhi1 ji4] /meanwhile/at the same time/
-在此後 在此后 [zai4 ci3 hou4] /after this/from then on/
 在深處 在深处 [zai4 shen1 chu4] /deeply/
 在理 在理 [zai4 li3] /reasonable/sensible/
 在線 在线 [zai4 xian4] /online; connected to the Internet/(fig.) (coll.) (of a person) mentally focused; engaged; (of skills, performance etc) sharp; on point; functioning at a high level/
@@ -25758,6 +25767,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 城府 城府 [cheng2 fu3] /subtle/shrewd/sophisticated/
 城廂 城厢 [Cheng2 xiang1] /see 城廂區|城厢区[Cheng2 xiang1 Qu1]/
 城廂區 城厢区 [Cheng2 xiang1 Qu1] /Chengxiang, a district of Putian City 莆田市[Pu2 tian2 Shi4], Fujian/
+城建 城建 [cheng2 jian4] /urban development; urban construction (abbr. for 城市建設|城市建设[cheng2 shi4 jian4 she4])/
 城東 城东 [Cheng2 dong1] /see 城東區|城东区[Cheng2 dong1 Qu1]/
 城東區 城东区 [Cheng2 dong1 Qu1] /Chengdong, a district of Xining City 西寧市|西宁市[Xi1 ning2 Shi4], Qinghai/
 城根 城根 [cheng2 gen1] /sections of a city close to the city wall/
@@ -26846,7 +26856,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 壓價 压价 [ya1 jia4] /to depress prices/
 壓克力 压克力 [ya1 ke4 li4] /(Tw) (loanword) acrylic/
 壓制 压制 [ya1 zhi4] /to suppress/to inhibit/to stifle/
-壓力 压力 [ya1 li4] /pressure/
+壓力 压力 [ya1 li4] /pressure/(coll.) to put pressure on (sb); to give (sb) a hard time/
 壓力容器 压力容器 [ya1 li4 rong2 qi4] /pressure vessel/autoclave/
 壓力山大 压力山大 [ya1 li4 shan1 da4] /(jocular) to be under great pressure (a pun on 亞歷山大|亚历山大[Ya4 li4 shan1 da4])/
 壓力強度 压力强度 [ya1 li4 qiang2 du4] /pressure (as measured)/
@@ -27204,7 +27214,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 外場人 外场人 [wai4 chang2 ren2] /sophisticated, worldly person/man of the world/
 外太空 外太空 [wai4 tai4 kong1] /outer space/
 外套 外套 [wai4 tao4] /outer garment; jacket; coat (CL:件[jian4])/
-外婆 外婆 [wai4 po2] /(coll.) mother's mother/maternal grandmother/
+外婆 外婆 [wai4 po2] /mother's mother; maternal grandmother/
 外媒 外媒 [wai4 mei2] /foreign news media (abbr. for 外國媒體|外国媒体[wai4 guo2 mei2 ti3])/
 外嫁 外嫁 [wai4 jia4] /(of a woman) to marry a non-local or foreigner/
 外子 外子 [wai4 zi3] /(polite) my husband/
@@ -29929,12 +29939,16 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 奰 奰 [bi4] /anger/
 女 女 [nu:3] /female/woman/daughter/
 女 女 [ru3] /old variant of 汝[ru3]/
+女一 女一 [nu:3 yi1] /female lead/
+女一號 女一号 [nu:3 yi1 hao4] /female lead/
 女上位 女上位 [nu:3 shang4 wei4] /woman-on-top sex position/
 女主 女主 [nu:3 zhu3] /female lead; female protagonist/
 女主人 女主人 [nu:3 zhu3 ren2] /hostess/mistress/
 女主人公 女主人公 [nu:3 zhu3 ren2 gong1] /heroine (of a novel or film)/main female protagonist/
 女主角 女主角 [nu:3 zhu3 jue2] /female lead; female protagonist/
 女乘務員 女乘务员 [nu:3 cheng2 wu4 yuan2] /stewardess/female flight attendant/
+女二 女二 [nu:3 er4] /second female lead/
+女二號 女二号 [nu:3 er4 hao4] /second female lead/
 女人 女人 [nu:3 ren2] /woman/
 女人 女人 [nu:3 ren5] /wife/
 女人家 女人家 [nu:3 ren2 jia5] /women (in general)/
@@ -30978,6 +30992,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 婚約 婚约 [hun1 yue1] /engagement/wedding contract/
 婚紗 婚纱 [hun1 sha1] /wedding dress/
 婚紗攝影 婚纱摄影 [hun1 sha1 she4 ying3] /wedding photos (done in studio, kit and caboodle taken care of by the studio)/
+婚紗照 婚纱照 [hun1 sha1 zhao4] /photographic portrait in wedding attire (typically taken well before the wedding)/
 婚育 婚育 [hun1 yu4] /marriage and childbirth/
 婚變 婚变 [hun1 bian4] /marriage upheaval (infidelity, divorce etc)/marriage breakup/
 婚車 婚车 [hun1 che1] /wedding car/
@@ -32041,6 +32056,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 安全網 安全网 [an1 quan2 wang3] /safety net/
 安全考慮 安全考虑 [an1 quan2 kao3 lu:4] /security concerns; safety considerations/
 安全褲 安全裤 [an1 quan2 ku4] /safety shorts (worn under a skirt or dress to prevent accidental exposure)/
+安全許可 安全许可 [an1 quan2 xu3 ke3] /security clearance/
 安全詞 安全词 [an1 quan2 ci2] /(BDSM) safe word/
 安全閥 安全阀 [an1 quan2 fa2] /safety valve/
 安全防范 安全防范 [an1 quan2 fang2 fan4] /security (protection of people and property)/
@@ -33548,7 +33564,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 實穿 实穿 [shi2 chuan1] /(of an item of clothing) practical/
 實線 实线 [shi2 xian4] /solid line/continuous line/
 實繳資本 实缴资本 [shi2 jiao3 zi1 ben3] /paid-in capital/contributed capital (finance)/
-實習 实习 [shi2 xi2] /to practice/field work/to intern/internship/
+實習 实习 [shi2 xi2] /to undergo practical training; to do an internship/
 實習生 实习生 [shi2 xi2 sheng1] /intern (esp. a student in practical training)/
 實職 实职 [shi2 zhi2] /active participation/
 實肘 实肘 [shi2 zhou3] /full arm (method of painting)/
@@ -35323,6 +35339,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 尿布疹 尿布疹 [niao4 bu4 zhen3] /diaper rash/
 尿床 尿床 [niao4 chuang2] /to wet the bed/
 尿急 尿急 [niao4 ji2] /urinary urgency/
+尿性 尿性 [niao4 xing4] /(dialect) gutsy; tough; unyielding; formidable/(coll.) nature; characteristic behavior; habitual tendencies (often disparaging)/
 尿意 尿意 [niao4 yi4] /an urge to urinate/
 尿樣 尿样 [niao4 yang4] /urine sample/
 尿檢 尿检 [niao4 jian3] /urine test/urinalysis/to do a urine test/
@@ -36689,6 +36706,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 巧匠 巧匠 [qiao3 jiang4] /skilled workman/
 巧合 巧合 [qiao3 he2] /coincidence/coincidental/to coincide/
 巧固球 巧固球 [qiao3 gu4 qiu2] /tchoukball (loanword)/
+巧奪天工 巧夺天工 [qiao3 duo2 tian1 gong1] /(idiom) (of craftsmanship) masterful; superb/
 巧妙 巧妙 [qiao3 miao4] /ingenious; clever/ingenuity; artifice/
 巧婦 巧妇 [qiao3 fu4] /clever wife/ingenious housewife/Eurasian wren (Troglodytes troglodytes)/
 巧婦難為無米之炊 巧妇难为无米之炊 [qiao3 fu4 nan2 wei2 wu2 mi3 zhi1 chui1] /The cleverest housewife cannot cook without rice (idiom); You won't get anywhere without equipment./
@@ -41149,7 +41167,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 心電圖 心电图 [xin1 dian4 tu2] /electrocardiogram (ECG)/
 心電感應 心电感应 [xin1 dian4 gan3 ying4] /telepathy/
 心靈 心灵 [xin1 ling2] /bright/smart/quick-witted/heart/thoughts/spirit/
-心靈上 心灵上 [xin1 ling2 shang4] /spiritual/
 心靈感應 心灵感应 [xin1 ling2 gan3 ying4] /telepathy/
 心靈手巧 心灵手巧 [xin1 ling2 shou3 qiao3] /capable/clever/dexterous/
 心靈雞湯 心灵鸡汤 [xin1 ling2 ji1 tang1] /(often used disparagingly) feel-good motivational story or quote (from the Chinese translation of the title of the 1993 self-help bestseller "Chicken Soup for the Soul")/
@@ -43891,7 +43908,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 成吉思汗 成吉思汗 [Cheng2 ji2 si1 han2] /Genghis Khan (1162-1227), founder and ruler of the Mongol Empire/
 成名 成名 [cheng2 ming2] /to make one's name; to become famous/
 成名作 成名作 [cheng2 ming2 zuo4] /seminal work that propels a writer (or artist, composer etc) to fame/
-成品 成品 [cheng2 pin3] /finished goods/a finished product/
+成品 成品 [cheng2 pin3] /finished product; finished goods/
 成品油 成品油 [cheng2 pin3 you2] /refined oil/
 成員 成员 [cheng2 yuan2] /member/
 成員國 成员国 [cheng2 yuan2 guo2] /member country/
@@ -44592,7 +44609,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 手續 手续 [shou3 xu4] /procedure/CL:道[dao4],個|个[ge4]/formalities/
 手續費 手续费 [shou3 xu4 fei4] /service charge/processing fee/commission/
 手肘 手肘 [shou3 zhou3] /elbow/
-手背 手背 [shou3 bei4] /back of the hand/
+手背 手背 [shou3 bei4] /the back of the hand/
 手脖子 手脖子 [shou3 bo2 zi5] /wrist (dialect)/
 手腕 手腕 [shou3 wan4] /wrist/trickery/finesse/ability/skill/
 手腕子 手腕子 [shou3 wan4 zi5] /wrist/
@@ -44901,7 +44918,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 打杈 打杈 [da3 cha4] /to prune (branches)/
 打架 打架 [da3 jia4] /to fight/to scuffle/to come to blows/CL:場|场[chang2]/
 打柴 打柴 [da3 chai2] /to chop firewood/to gather firewood/
-打格子 打格子 [da3 ge2 zi5] /to draw a rectangular grid (e.g. of farmland)/to checker/
+打格子 打格子 [da3 ge2 zi5] /to draw a grid; to mark out a grid/
 打棍子 打棍子 [da3 gun4 zi5] /to bludgeon/to hit with a big stick/
 打棚 打棚 [da3 peng2] /(dialect) to joke/
 打槍 打枪 [da3 qiang1] /to fire a gun/to substitute for sb in sitting an examination/
@@ -45212,6 +45229,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 扮裝 扮装 [ban4 zhuang1] /to dress up and make up (like an actor)/
 扮裝皇后 扮装皇后 [ban4 zhuang1 huang2 hou4] /drag queen; female impersonator/
 扮豬吃老虎 扮猪吃老虎 [ban4 zhu1 chi1 lao3 hu3] /to play the wolf in sheep's clothing; to disguise oneself as sth harmless in order to lull one's target into letting their guard down/
+扮豬吃虎 扮猪吃虎 [ban4 zhu1 chi1 hu3] /see 扮豬吃老虎|扮猪吃老虎[ban4 zhu1 chi1 lao3 hu3]/
 扮酷 扮酷 [ban4 ku4] /to act cool/
 扯 扯 [che3] /to pull; to tug/to tear; to rip/to chat; to gossip/(dialect) to buy a length of cloth (or similar material)/(coll.) (Tw) ridiculous; far-fetched/
 扯住 扯住 [che3 zhu4] /to grasp firmly/
@@ -46755,6 +46773,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 括線 括线 [kuo4 xian4] /(math.) vinculum/
 括號 括号 [kuo4 hao4] /parentheses; brackets/
 拭 拭 [shi4] /to wipe/
+拭去 拭去 [shi4 qu4] /to wipe away; to wipe off/(fig.) to erase; to efface/
 拭子 拭子 [shi4 zi5] /swab/cotton pad/smear (for medical test)/
 拭抹 拭抹 [shi4 mo3] /to swab/to wipe up with a mop/
 拭目 拭目 [shi4 mu4] /to wipe one's eyes/fig. to remain vigilant/
@@ -49066,7 +49085,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 摞 摞 [luo4] /to pile up/to stack/a pile/a stack/
 摞管 摞管 [luo4 guan3] /to masturbate/
 摟 搂 [lou1] /to draw towards oneself/to gather/to gather up (one's gown, sleeves etc)/to grab (money)/to extort/
-摟 搂 [lou3] /to hug/to embrace/to hold in one's arms/
+摟 搂 [lou3] /to put one's arm(s) around; to hug; to embrace; to hold in one's arms/
 摟住 搂住 [lou3 zhu4] /to hold in one's arms/to embrace/
 摟抱 搂抱 [lou3 bao4] /to hug/to embrace/
 摟錢 搂钱 [lou1 qian2] /(coll.) to grab money/to rake in money/
@@ -49858,7 +49877,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 擬態 拟态 [ni3 tai4] /(biol.) mimicry/(protective) mimicry/camouflage/
 擬於不倫 拟于不伦 [ni3 yu2 bu4 lun2] /to draw an impossible comparison/
 擬游隼 拟游隼 [ni3 you2 sun3] /(bird species of China) Barbary falcon (Falco pelegrinoides)/
-擬球 拟球 [ni3 qiu2] /(math.) pseudosphere, a surface in ordinary space of constant negative curvature/
 擬稿 拟稿 [ni3 gao3] /to draft (a statement)/
 擬聲 拟声 [ni3 sheng1] /onomatopoeia/
 擬聲唱法 拟声唱法 [ni3 sheng1 chang4 fa3] /scat singing/
@@ -52433,6 +52451,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 方釳 方𨰿 [fang1 xi4] /(arch.) metal horn attached as shield to horse or to the axle of a chariot/
 方鉛礦 方铅矿 [fang1 qian1 kuang4] /galena/
 方陣 方阵 [fang1 zhen4] /square-shaped formation (military)/phalanx/(math.) matrix/
+方隊 方队 [fang1 dui4] /square or rectangular formation (of troops, parade participants etc)/
 方面 方面 [fang1 mian4] /respect/aspect/field/side/CL:個|个[ge4]/
 方音 方音 [fang1 yin1] /dialectal accent/
 方頂 方顶 [fang1 ding3] /square roof/
@@ -52525,7 +52544,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 旁遮普省 旁遮普省 [Pang2 zhe1 pu3 sheng3] /Punjab province of Pakistan/
 旁遮普邦 旁遮普邦 [Pang2 zhe1 pu3 bang1] /Punjab state in northwest India bordering Pakistan/
 旁邊 旁边 [pang2 bian1] /side; adjacent place/
-旁邊兒 旁边儿 [pang2 bian1 r5] /erhua variant of 旁邊|旁边[pang2 bian1]/
+旁邊兒 旁边儿 [pang2 bian1 r5] /erhua form of 旁邊|旁边[pang2 bian1]/
 旁門 旁门 [pang2 men2] /side door/
 旁門左道 旁门左道 [pang2 men2 zuo3 dao4] /dissenting religious sect (idiom); heretical school of opinion/dissident group/
 旁騖 旁骛 [pang2 wu4] /to be inattentive/to be distracted by sth/
@@ -52968,6 +52987,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 旬首 旬首 [xun2 shou3] /start of a ten day period/
 旭 旭 [xu4] /dawn/rising sun/
 旭日 旭日 [xu4 ri4] /the rising sun/
+旭日旗 旭日旗 [xu4 ri4 qi2] /Rising Sun Flag (Japanese flag depicting a red sun with radiating rays)/
 旭日東升 旭日东升 [xu4 ri4 dong1 sheng1] /(idiom) the morning sun rises in the eastern sky (fig. suggesting vitality and hope)/
 旮 旮 [ga1] /used in 旮旯[ga1 la2]/
 旮旯 旮旯 [ga1 la2] /corner/nook/recess/out-of-the-way place/
@@ -55502,6 +55522,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 望而卻步 望而却步 [wang4 er2 que4 bu4] /(lit.) to shrink back at the sight of (sth daunting) (idiom)/(fig.) to be deterred/
 望而生畏 望而生畏 [wang4 er2 sheng1 wei4] /(idiom) to feel intimidated/
 望而興嘆 望而兴叹 [wang4 er2 xing1 tan4] /to sigh (in dismay, admiration etc)/
+望聞問切 望闻问切 [wang4 wen2 wen4 qie4] /(idiom) to observe, listen and smell, question, and palpate (diagnostic methods used in TCM)/
 望花 望花 [Wang4 hua1] /see 望花區|望花区[Wang4 hua1 Qu1]/
 望花區 望花区 [Wang4 hua1 Qu1] /Wanghua, a district of Fushun City 撫順市|抚顺市[Fu3 shun4 Shi4], Liaoning/
 望見 望见 [wang4 jian4] /to espy/to spot/
@@ -56429,6 +56450,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 東京大學 东京大学 [Dong1 jing1 Da4 xue2] /Tokyo University, Japan/
 東京帝國大學 东京帝国大学 [Dong1 jing1 Di4 guo2 Da4 xue2] /Tokyo Imperial University (renamed Tokyo University after 1945)/
 東京灣 东京湾 [Dong1 jing1 Wan1] /Tokyo Bay/former name of 北部灣|北部湾[Bei3 bu4 Wan1], Gulf of Tonkin/
+東京都 东京都 [Dong1 jing1 Du1] /Tokyo Metropolis (one of Japan's 47 prefecture-level administrative divisions)/
 東伊運 东伊运 [Dong1 yi1 yun4] /abbr. for 東突厥斯坦伊斯蘭運動|东突厥斯坦伊斯兰运动[Dong1 Tu1 jue2 si1 tan3 Yi1 si1 lan2 Yun4 dong4] East Turkestan Islamic Movement (ETIM)/
 東倉里 东仓里 [Dong1 cang1 li3] /Dongchang-ni, North Korean missile launch site on Yellow Sea, 70 km from Chinese border/
 東倉鴞 东仓鸮 [dong1 cang1 xiao1] /(bird species of China) eastern barn owl (Tyto javanica)/
@@ -58287,7 +58309,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 棋子 棋子 [qi2 zi3] /chess piece/CL:個|个[ge4],顆|颗[ke1]/(fig.) a pawn (used by others for their own purposes)/
 棋局 棋局 [qi2 ju2] /state of play in a game of chess/(old) chessboard/
 棋手 棋手 [qi2 shou3] /chess player/
-棋格狀 棋格状 [qi2 ge2 zhuang4] /checkered pattern/chessboard/
 棋王 棋王 [qi2 wang2] /chess champion/
 棋盤 棋盘 [qi2 pan2] /chessboard/
 棋藝 棋艺 [qi2 yi4] /chess skill/
@@ -60260,6 +60281,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 欺君罔上 欺君罔上 [qi1 jun1 wang3 shang4] /to dupe one's sovereign/
 欺哄 欺哄 [qi1 hong3] /to dupe/to deceive/
 欺壓 欺压 [qi1 ya1] /to bully/to push around/
+欺師滅祖 欺师灭祖 [qi1 shi1 mie4 zu3] /(idiom) to betray one's teacher and dishonor one's tradition/
 欺生 欺生 [qi1 sheng1] /to cheat strangers/to bully strangers/(of domesticated animals) to be rebellious with unfamiliar people/
 欺男霸女 欺男霸女 [qi1 nan2 ba4 nu:3] /to oppress the people/to act tyrannically/
 欺瞞 欺瞒 [qi1 man2] /to fool/to hoodwink/to dupe/
@@ -60268,6 +60290,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 欺詐 欺诈 [qi1 zha4] /to cheat/
 欺詐者 欺诈者 [qi1 zha4 zhe3] /deceiver/
 欺負 欺负 [qi1 fu5] /to bully/
+欺軟怕硬 欺软怕硬 [qi1 ruan3 pa4 ying4] /(idiom) to bully the weak but fear the strong/
 欺辱 欺辱 [qi1 ru3] /to humiliate/humiliation/
 欺霜傲雪 欺霜傲雪 [qi1 shuang1 ao4 xue3] /(lit.) cold-resistant (idiom)/(fig.) remaining strong in harsh conditions; resilient; unyielding/
 欺騙 欺骗 [qi1 pian4] /to deceive; to cheat/
@@ -60523,7 +60546,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 歡聲 欢声 [huan1 sheng1] /cheers/cries of joy or approval/
 歡聲笑語 欢声笑语 [huan1 sheng1 xiao4 yu3] /cheers and laughter/
 歡蹦亂跳 欢蹦乱跳 [huan1 beng4 luan4 tiao4] /glowing with health and vivacity (idiom)/
-歡迎 欢迎 [huan1 ying2] /to welcome/welcome/
+歡迎 欢迎 [huan1 ying2] /to welcome; to greet warmly; to gladly accept/welcome!/
 歡迎光臨 欢迎光临 [huan1 ying2 guang1 lin2] /Welcome! (used by staff to greet customers when they enter a shop or restaurant)/
 歡送 欢送 [huan1 song4] /to see off/to send off/
 歡送會 欢送会 [huan1 song4 hui4] /farewell party/
@@ -65326,7 +65349,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 浬 浬 [li3] /nautical mile/
 浭 浭 [Geng1] /name of a river in Hebei/
 浮 浮 [fu2] /to float/superficial/floating/unstable/movable/provisional/temporary/transient/impetuous/hollow/inflated/to exceed/superfluous/excessive/surplus/
-浮上 浮上 [fu2 shang4] /to float up/to rise to the surface/fig. to rise in the world/
 浮世 浮世 [fu2 shi4] /(Buddhism) the world of the living/
 浮世繪 浮世绘 [fu2 shi4 hui4] /ukiyo-e/
 浮光掠影 浮光掠影 [fu2 guang1 lu:e4 ying3] /flickering light and passing shadows (idiom)/blurred scenery/cursory/superficial/
@@ -66144,7 +66166,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 淚失禁 泪失禁 [lei4 shi1 jin4] /(slang) to cry uncontrollably when emotionally overwhelmed/
 淚奔 泪奔 [lei4 ben1] /(slang) to get emotional/
 淚如雨下 泪如雨下 [lei4 ru2 yu3 xia4] /tears falling like rain (idiom)/
-淚水 泪水 [lei4 shui3] /teardrop/tears/
+淚水 泪水 [lei4 shui3] /tears/
 淚水漣漣 泪水涟涟 [lei4 shui3 lian2 lian2] /in floods of tears (idiom)/
 淚汪汪 泪汪汪 [lei4 wang1 wang1] /tearful/brimming with tears/
 淚流滿面 泪流满面 [lei4 liu2 man3 mian4] /cheeks streaming with tears (idiom)/
@@ -70045,6 +70067,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 無奇不有 无奇不有 [wu2 qi2 bu4 you3] /nothing is too bizarre/full of extraordinary things/
 無奈 无奈 [wu2 nai4] /to have no alternative/frustrated/exasperated/helpless/(conjunction) but unfortunately/
 無奸不商 无奸不商 [wu2 jian1 bu4 shang1] /all businessmen are evil (idiom)/
+無妄之災 无妄之灾 [wu2 wang4 zhi1 zai1] /(idiom) unexpected and undeserved misfortune/
 無妨 无妨 [wu2 fang2] /no harm (in doing it)/One might as well./It won't hurt./no matter/it's no bother/
 無孔不鑽 无孔不钻 [wu2 kong3 bu4 zuan1] /lit. leave no hole undrilled (idiom); to latch on to every opportunity/
 無字碑 无字碑 [wu2 zi4 bei1] /stone tablet without inscription/blank stele/
@@ -70697,6 +70720,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 煩雜 烦杂 [fan2 za2] /many and disorderly/muddled/
 煬 炀 [yang2] /molten/smelt/
 煮 煮 [zhu3] /to cook/to boil/
+煮啤酒 煮啤酒 [zhu3 pi2 jiu3] /mulled beer/
 煮沸 煮沸 [zhu3 fei4] /to boil/
 煮法 煮法 [zhu3 fa3] /cooking method/
 煮熟 煮熟 [zhu3 shou2] /to boil thoroughly/to cook thoroughly/
@@ -71088,6 +71112,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 燈 灯 [deng1] /lamp/light/lantern/CL:盞|盏[zhan3]/
 燈下黑 灯下黑 [deng1 xia4 hei1] /(lit.) it's dark right under the lamp/(fig.) people tend to overlook things right under their noses/
 燈光 灯光 [deng1 guang1] /(stage) lighting/light/
+燈光秀 灯光秀 [deng1 guang1 xiu4] /light show/
 燈塔 灯塔 [deng1 ta3] /lighthouse (CL:座[zuo4])/
 燈塔守 灯塔守 [deng1 ta3 shou3] /lighthouse keeper/
 燈塔市 灯塔市 [Deng1 ta3 Shi4] /Dengta, a county-level city in Liaoyang City 遼陽市|辽阳市[Liao2 yang2 Shi4], Liaoning/
@@ -71372,7 +71397,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 爆胎 爆胎 [bao4 tai1] /(of a car, bike etc) to get a flat tire/
 爆艙 爆舱 [bao4 cang1] /to run out of cargo space (on a ship or plane)/
 爆花 爆花 [bao4 hua1] /see 爆米花[bao4 mi3 hua1]/
-爆菊花 爆菊花 [bao4 ju2 hua1] /(slang) to stick sth up the anus/to have anal intercourse/
+爆菊 爆菊 [bao4 ju2] /see 爆菊花[bao4 ju2 hua1]/
+爆菊花 爆菊花 [bao4 ju2 hua1] /(vulgar) to poke or penetrate sb's anus; to have anal sex/
 爆表 爆表 [bao4 biao3] /off the charts/extreme/beyond the normal range of measurement/
 爆裂 爆裂 [bao4 lie4] /to rupture/to burst/to explode/
 爆裂物 爆裂物 [bao4 lie4 wu4] /explosives/
@@ -71801,6 +71827,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 牛樟 牛樟 [niu2 zhang1] /Cinnamomum kanehirae/small-leaf camphor/stout camphor (indigenous to Taiwan)/
 牛橋 牛桥 [niu2 qiao2] /Oxbridge/Cambridge and Oxford/
 牛欄 牛栏 [niu2 lan2] /cattle pen/
+牛歡喜 牛欢喜 [niu2 huan1 xi3] /(Cantonese) cow's vulva (as food)/
 牛毛 牛毛 [niu2 mao2] /ox hair (used as a metaphor for sth very numerous or sth fine and delicate)/
 牛氣 牛气 [niu2 qi5] /(coll.) haughty/overbearing/(economics) bullish/
 牛油 牛油 [niu2 you2] /butter/beef tallow/
@@ -72915,6 +72942,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 獨領風騷 独领风骚 [du2 ling3 feng1 sao1] /most outstanding/par excellence/
 獨頭蒜 独头蒜 [du2 tou2 suan4] /solo garlic; single-clove garlic/
 獨顯 独显 [du2 xian3] /(computing) discrete GPU; dedicated GPU (abbr. for 獨立顯卡|独立显卡[du2 li4 xian3 ka3])/
+獨食難肥 独食难肥 [du2 shi2 nan2 fei2] /(idiom) it's hard to prosper if one tries to keep all the benefits to oneself/
 獨體 独体 [du2 ti3] /autonomous body/independent system/
 獨體字 独体字 [du2 ti3 zi4] /single-component character/
 獨龍 独龙 [Du2 long2] /Derung ethnic group/
@@ -73391,7 +73419,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 玻璃市 玻璃市 [Bo1 li2 shi4] /Perlis, state of Malaysia adjacent to Thailand, capital Kangar 加央[Jia1 yang1]/
 玻璃帷幕 玻璃帷幕 [bo1 li5 wei2 mu4] /(Tw) glass curtain wall/
 玻璃幕牆 玻璃幕墙 [bo1 li5 mu4 qiang2] /glass curtain wall/
-玻璃心 玻璃心 [bo1 li5 xin1] /(slang) overly sensitive/butthurt/
+玻璃心 玻璃心 [bo1 li5 xin1] /(coll.) emotional fragility; oversensitivity/(coll.) emotionally fragile; overly sensitive/(coll.) overly sensitive person; snowflake/
 玻璃杯 玻璃杯 [bo1 li5 bei1] /drinking glass/
 玻璃水 玻璃水 [bo1 li5 shui3] /windshield washer fluid/
 玻璃球 玻璃球 [bo1 li5 qiu2] /a marble (used in games)/
@@ -75137,11 +75165,15 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 申飭 申饬 [shen1 chi4] /to warn/to blame/to rebuke/also written 申斥/
 甴 甴 [zha2] /used in 曱甴[yue1 zha2]/
 男 男 [nan2] /(bound form) male/baron, the lowest of the five ranks of nobility 五等爵位[wu3 deng3 jue2 wei4]/
+男一 男一 [nan2 yi1] /male lead/
+男一號 男一号 [nan2 yi1 hao4] /male lead/
 男丁 男丁 [nan2 ding1] /adult male/
 男中音 男中音 [nan2 zhong1 yin1] /baritone/
 男主 男主 [nan2 zhu3] /male lead; male protagonist/
 男主外，女主內 男主外，女主内 [nan2 zhu3 wai4 , nu:3 zhu3 nei4] /men go out to work and women stay at home (idiom)/
 男主角 男主角 [nan2 zhu3 jue2] /male lead; male protagonist/
+男二 男二 [nan2 er4] /second male lead/
+男二號 男二号 [nan2 er4 hao4] /second male lead/
 男人 男人 [nan2 ren2] /a man/a male/men/CL:個|个[ge4]/
 男人不壞，女人不愛 男人不坏，女人不爱 [nan2 ren2 bu4 huai4 , nu:3 ren2 bu4 ai4] /women love bad guys/
 男人婆 男人婆 [nan2 ren2 po2] /tomboy/
@@ -76402,7 +76434,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 登機門 登机门 [deng1 ji1 men2] /boarding gate/
 登臨 登临 [deng1 lin2] /to visit places famous for their scenery/
 登臺表演 登台表演 [deng1 tai2 biao3 yan3] /to go on stage/
-登記 登记 [deng1 ji4] /to register (one's name)/
+登記 登记 [deng1 ji4] /to register; to record (information)/(of a couple) to register one's marriage/
 登記員 登记员 [deng1 ji4 yuan2] /registrar/
 登記用戶 登记用户 [deng1 ji4 yong4 hu4] /registered user/
 登記表 登记表 [deng1 ji4 biao3] /registration form/
@@ -77564,6 +77596,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 盆景 盆景 [pen2 jing3] /bonsai/landscape in a pot/
 盆栽 盆栽 [pen2 zai1] /to grow (a plant) in a pot/potted plant (sometimes refers specifically to a bonsai plant)/
 盆浴 盆浴 [pen2 yu4] /bathtub/
+盆滿缽滿 盆满钵满 [pen2 man3 bo1 man3] /(idiom) to make a lot of money; to make a huge profit/
+盆滿缽盈 盆满钵盈 [pen2 man3 bo1 ying2] /see 盆滿缽滿|盆满钵满[pen2 man3 bo1 man3]/
 盆缽 盆钵 [pen2 bo1] /generic term for pottery/
 盆腔 盆腔 [pen2 qiang1] /the pelvic cavity/birth canal/
 盆花 盆花 [pen2 hua1] /potted flower/
@@ -77824,6 +77858,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 盤桓 盘桓 [pan2 huan2] /to pace/to linger/to stay over/to spiral/to hover/
 盤梯 盘梯 [pan2 ti1] /spiral staircase/
 盤活 盘活 [pan2 huo2] /to revitalize (assets, resources etc)/
+盤滿缽滿 盘满钵满 [pan2 man3 bo1 man3] /see 盆滿缽滿|盆满钵满[pen2 man3 bo1 man3]/
 盤球 盘球 [pan2 qiu2] /(sports) to dribble/
 盤盤 盘盘 [pan2 pan2] /twisting and turning/
 盤石 盘石 [pan2 shi2] /variant of 磐石[pan2 shi2]/
@@ -78083,8 +78118,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 直系親屬 直系亲属 [zhi2 xi4 qin1 shu3] /next of kin/immediate dependant/
 直給 直给 [zhi2 gei3] /(slang) direct (in the way sth is conveyed or presented)/
 直線 直线 [zhi2 xian4] /straight line/sharply (rise or fall)/
-直線加速器 直线加速器 [zhi2 xian4 jia1 su4 qi4] /linear accelerator/
-直線性加速器 直线性加速器 [zhi2 xian4 xing4 jia1 su4 qi4] /linear accelerator/
+直線加速器 直线加速器 [zhi2 xian4 jia1 su4 qi4] /(physics) linear accelerator (linac)/
 直翅目 直翅目 [zhi2 chi4 mu4] /Orthoptera (insect order including grasshoppers, crickets and locusts)/
 直腳鞋 直脚鞋 [zhi2 jiao3 xie2] /shoe that can be worn on either foot/
 直腸 直肠 [zhi2 chang2] /rectum (anatomy)/
@@ -78337,18 +78371,19 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 省卻 省却 [sheng3 que4] /to save/to get rid of (so saving space)/
 省去 省去 [sheng3 qu4] /to omit/to dispense with/to make unnecesary/to save (time, trouble etc)/
 省吃儉用 省吃俭用 [sheng3 chi1 jian3 yong4] /(idiom) to live frugally/
-省垣 省垣 [sheng3 yuan2] /a provincial capital/
+省垣 省垣 [sheng3 yuan2] /(literary) provincial capital/
 省城 省城 [sheng3 cheng2] /provincial capital/
 省委 省委 [sheng3 wei3] /provincial Party committee/
 省字號 省字号 [sheng3 zi4 hao4] /an apostrophe (punct.)/
 省察 省察 [xing3 cha2] /to examine/to cast a critical eye over (especially in the context of introspection)/
 省市 省市 [sheng3 shi4] /provinces and cities/
+省府 省府 [sheng3 fu3] /provincial government/provincial capital/
 省得 省得 [sheng3 de5] /to avoid/so as to save (money or time)/
 省心 省心 [sheng3 xin1] /to cause no trouble/to be spared worry/worry-free/
 省悟 省悟 [xing3 wu4] /to wake up to reality/to come to oneself/to realize/to see the truth/
 省會 省会 [sheng3 hui4] /provincial capital/
 省油的燈 省油的灯 [sheng3 you2 de5 deng1] /sb who is easy to deal with (usu. in the negative, e.g. after 不是[bu4 shi4])/
-省治 省治 [sheng3 zhi4] /a provincial capital/
+省治 省治 [sheng3 zhi4] /(old) provincial capital/
 省流 省流 [sheng3 liu2] /to conserve mobile data; to minimize mobile data usage (abbr. for 省流量[sheng3 liu2 liang4])/
 省港澳 省港澳 [sheng3 Gang3 Ao4] /abbr. for the economic region of Guangdong Province (or Guangzhou), Hong Kong and Macao/
 省界 省界 [sheng3 jie4] /provincial boundary/
@@ -78557,6 +78592,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 真後生動物 真后生动物 [zhen1 hou4 sheng1 dong4 wu4] /eumetazoa/subkingdom of animals excluding sponges/
 真心 真心 [zhen1 xin1] /wholeheartedness; sincerity/
 真心實意 真心实意 [zhen1 xin1 shi2 yi4] /(idiom) genuine; sincere; wholehearted/
+真心話 真心话 [zhen1 xin1 hua4] /one's true thoughts or feelings (expressed in words)/
 真心話大冒險 真心话大冒险 [Zhen1 xin1 hua4 Da4 Mao4 xian3] /The Moment of Truth (TV show)/Truth or Dare (game)/
 真性 真性 [zhen1 xing4] /real/the nature of sth/
 真怪 真怪 [zhen1 guai4] /odd/unusual/I can't believe that .../
@@ -79162,6 +79198,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 知乎 知乎 [Zhi1 hu1] /Zhihu, Chinese Q&A website modeled on Quora, at zhihu.com, launched in Jan 2011/
 知了 知了 [zhi1 liao3] /cicada (onom.)/
 知了猴 知了猴 [zhi1 liao3 hou2] /(coll.) newly-emerged cicada nymph/
+知事 知事 [zhi1 shi4] /governor of a Japanese prefecture or South Korean province/(historical) county magistrate (in the early Republic of China)/(literary) sensible; reasonable/
 知交 知交 [zhi1 jiao1] /intimate friend/
 知人善任 知人善任 [zhi1 ren2 shan4 ren4] /(idiom) expert at appointing people according to their abilities; to put the right people in the right places/
 知人善用 知人善用 [zhi1 ren2 shan4 yong4] /see 知人善任[zhi1 ren2 shan4 ren4]/
@@ -79899,7 +79936,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 硫酸鋁 硫酸铝 [liu2 suan1 lu:3] /aluminum sulfate/
 硫酸鋇 硫酸钡 [liu2 suan1 bei4] /barium sulfate/
 硫酸鎂 硫酸镁 [liu2 suan1 mei3] /magnesium sulfate/
-硫酸鐵 硫酸铁 [liu2 suan1 tie3] /ferrous sulfate/
+硫酸鐵 硫酸铁 [liu2 suan1 tie3] /iron(III) sulfate; ferric sulfate/
 硫酸鹽 硫酸盐 [liu2 suan1 yan2] /sulfate/
 硫醇 硫醇 [liu2 chun2] /thiol (chemistry)/
 硫黃 硫黄 [liu2 huang2] /sulfur/
@@ -83483,7 +83520,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 筳 筳 [ting2] /bamboo pole/spindle/
 筴 策 [ce4] /variant of 策[ce4]/
 筵 筵 [yan2] /bamboo mat for sitting/
-筵上 筵上 [yan2 shang3] /feast/
 筵席 筵席 [yan2 xi2] /banquet/mat for sitting/
 筵席捐 筵席捐 [yan2 xi2 juan1] /tax on a banquet or feast/
 筵讌 筵宴 [yan2 yan4] /feast/banquet/
@@ -87680,6 +87716,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 缺額 缺额 [que1 e2] /vacancy/
 缺點 缺点 [que1 dian3] /weak point/fault/shortcoming/disadvantage/CL:個|个[ge4]/
 缽 钵 [bo1] /small earthenware plate or basin/a monk's alms bowl/Sanskrit paatra/
+缽滿盆滿 钵满盆满 [bo1 man3 pen2 man3] /see 盆滿缽滿|盆满钵满[pen2 man3 bo1 man3]/
 缽盂 钵盂 [bo1 yu2] /alms bowl/
 缽頭 钵头 [bo1 tou2] /earthen bowl (Shanghainese)/
 缾 瓶 [ping2] /variant of 瓶[ping2]/
@@ -90783,6 +90820,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 能夠 能够 [neng2 gou4] /to be capable of/to be able to/can/
 能寫會算 能写会算 [neng2 xie3 hui4 suan4] /(idiom) to be literate and numerate/
 能屈能伸 能屈能伸 [neng2 qu1 neng2 shen1] /can bow and submit, or can stand tall (idiom, from Book of Changes); ready to give and take/flexible/
+能工巧匠 能工巧匠 [neng2 gong1 qiao3 jiang4] /(idiom) skilled craftsman; skilled artisan/
+能工智人 能工智人 [neng2 gong1 zhi4 ren2] /(neologism, attested by 2026) human worker (in contrast to AI) (humorous rearrangement of the characters in 人工智能[ren2 gong1 zhi4 neng2])/
 能幹 能干 [neng2 gan4] /capable/competent/
 能彀 能彀 [neng2 gou4] /old variant of 能夠|能够[neng2 gou4]/
 能手 能手 [neng2 shou3] /expert/
@@ -92182,7 +92221,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 自熱 自热 [zi4 re4] /to heat up by itself; (attributive) self-heating (esp. of meal kits heated with a water-activated pack)/
 自燃 自燃 [zi4 ran2] /spontaneous combustion/
 自營 自营 [zi4 ying2] /self-operated/to operate one's own business/
-自營商 自营商 [zi4 ying2 shang1] /dealer/
+自營商 自营商 [zi4 ying2 shang1] /(finance) dealer (trading on its own account)/(Tw) self-employed businessperson/
 自爆 自爆 [zi4 bao4] /to explode/spontaneous detonation/self-detonation/suicide bombing/to disclose private matters about oneself/
 自理 自理 [zi4 li3] /to take care of oneself/to provide for oneself/
 自甘墮落 自甘堕落 [zi4 gan1 duo4 luo4] /to abandon oneself (idiom)/to let oneself go/
@@ -92392,7 +92431,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 臭蟲 臭虫 [chou4 chong2] /bedbug (Cimex lectularius)/tick/
 臭豆腐 臭豆腐 [chou4 dou4 fu5] /stinky tofu/strong-smelling preserved beancurd/fig. rough exterior but lovable person/
 臭貨 臭货 [chou4 huo4] /low-quality goods/scumbag/bitch/
-臭跡 臭迹 [chou4 ji4] /scent (smell of person or animal used for tracking)/
 臭錢 臭钱 [chou4 qian2] /dirty money/
 臭鼬 臭鼬 [chou4 you4] /skunk/
 臯 皋 [gao1] /variant of 皋[gao1]/
@@ -95532,6 +95570,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 葫蘆島 葫芦岛 [Hu2 lu2 dao3] /see 葫蘆島市|葫芦岛市[Hu2 lu2 dao3 Shi4]/
 葫蘆島市 葫芦岛市 [Hu2 lu2 dao3 Shi4] /Huludao, prefecture-level city in Liaoning Province 遼寧省|辽宁省[Liao2 ning2 Sheng3]/
 葫蘆巴 葫芦巴 [hu2 lu2 ba1] /fenugreek/
+葫蘆素 葫芦素 [hu2 lu5 su4] /(biochemistry) cucurbitacin/
 葫蘆絲 葫芦丝 [hu2 lu2 si1] /hulusi, aka cucurbit flute (a kind of free reed wind instrument)/
 葫蘆裡賣的是什麼藥 葫芦里卖的是什么药 [hu2 lu5 li3 mai4 de5 shi4 shen2 me5 yao4] /what has (he) got up (his) sleeve?/what's going on?/
 葬 葬 [zang4] /to bury (the dead)/to inter/
@@ -96278,8 +96317,9 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 薛仁貴 薛仁贵 [Xue1 Ren2 gui4] /Xue Rengui (614-683) great Tang dynasty general/
 薛城 薛城 [Xue1 cheng2] /see 薛城區|薛城区[Xue1 cheng2 Qu1]/
 薛城區 薛城区 [Xue1 cheng2 Qu1] /Xuecheng, a district of Zaozhuang City 棗莊市|枣庄市[Zao3 zhuang1 Shi4], Shandong/
-薛定諤 薛定谔 [Xue1 ding4 e4] /Erwin Schrödinger (1887-1961), Austrian physicist/
+薛定諤 薛定谔 [Xue1 ding4 e4] /Erwin Schrödinger (1887–1961), Austrian physicist/
 薛定諤方程 薛定谔方程 [Xue1 ding4 e4 fang1 cheng2] /Schrödinger's wave equation/
+薛定諤的貓 薛定谔的猫 [Xue1 ding4 e4 de5 mao1] /Schrödinger's cat/
 薛寶釵 薛宝钗 [Xue1 Bao3 chai1] /Xue Baochai, female character in Dream of Red Mansions, married to Jia Baoyu 賈寶玉|贾宝玉/
 薛居正 薛居正 [Xue1 Ju1 zheng4] /Xue Juzheng (912-981), Song historian and compiler of History of the Five Dynasties between Tang and Song 舊五代史|旧五代史/
 薛福成 薛福成 [Xue1 Fu2 cheng2] /Xue Fucheng (1838-1894), Qing official and progressive political theorist/
@@ -97129,13 +97169,12 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 虛擬 虚拟 [xu1 ni3] /to imagine; to make up/fictitious; theoretical; hypothetical/(computing) to emulate/(computing) virtual/
 虛擬實境 虚拟实境 [xu1 ni3 shi2 jing4] /virtual reality (Tw)/
 虛擬專用網絡 虚拟专用网络 [xu1 ni3 zhuan1 yong4 wang3 luo4] /virtual private network (VPN)/
-虛擬機 虚拟机 [xu1 ni3 ji1] /virtual machine/
+虛擬機 虚拟机 [xu1 ni3 ji1] /(computing) virtual machine/
 虛擬現實 虚拟现实 [xu1 ni3 xian4 shi2] /virtual reality/
 虛擬環境 虚拟环境 [xu1 ni3 huan2 jing4] /virtual environment/
 虛擬私人網絡 虚拟私人网络 [xu1 ni3 si1 ren2 wang3 luo4] /virtual private network (VPN)/
 虛擬網絡 虚拟网络 [xu1 ni3 wang3 luo4] /virtual network/
 虛擬語氣 虚拟语气 [xu1 ni3 yu3 qi4] /subjunctive mood (grammar)/
-虛擬連接 虚拟连接 [xu1 ni3 lian2 jie1] /virtual connection/
 虛數 虚数 [xu1 shu4] /imaginary number/
 虛文 虚文 [xu1 wen2] /dead letter/rule no longer in force/empty formality/
 虛文浮禮 虚文浮礼 [xu1 wen2 fu2 li3] /empty formality/
@@ -107704,6 +107743,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 退換 退换 [tui4 huan4] /to exchange (a purchased item)/
 退換貨 退换货 [tui4 huan4 huo4] /to return a product for another item/
 退散 退散 [tui4 san4] /to retreat and scatter/to recede; to wane/
+退敵 退敌 [tui4 di2] /to repel the enemy; to force the enemy to retreat/
 退格鍵 退格键 [tui4 ge2 jian4] /backspace (keyboard)/
 退款 退款 [tui4 kuan3] /to refund/refund/
 退步 退步 [tui4 bu4] /to do less well than before/to make a concession/setback/backward step/leeway/room to maneuver/fallback/
@@ -108760,7 +108800,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 運動家 运动家 [yun4 dong4 jia1] /athlete/sportsman/activist/
 運動戰 运动战 [yun4 dong4 zhan4] /mobile warfare/
 運動方程 运动方程 [yun4 dong4 fang1 cheng2] /equations of motion/
-運動會 运动会 [yun4 dong4 hui4] /sports competition/CL:個|个[ge4]/
+運動會 运动会 [yun4 dong4 hui4] /sports meet; athletic meet/
 運動服 运动服 [yun4 dong4 fu2] /sportswear/
 運動病 运动病 [yun4 dong4 bing4] /car sickness/motion sickness/
 運動相機 运动相机 [yun4 dong4 xiang4 ji1] /action camera/
@@ -111369,9 +111409,13 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 量子沫 量子沫 [liang4 zi3 mo4] /quantum foam (in string theory, and science fiction)/
 量子糾纏 量子纠缠 [liang4 zi3 jiu1 chan2] /quantum entanglement (physics)/
 量子色動力學 量子色动力学 [liang4 zi3 se4 dong4 li4 xue2] /quantum chromodynamics (particle physics)/
+量子計算 量子计算 [liang4 zi3 ji4 suan4] /quantum computing/
+量子計算機 量子计算机 [liang4 zi3 ji4 suan4 ji1] /quantum computer/
 量子論 量子论 [liang4 zi3 lun4] /quantum theory (physics)/
+量子運算 量子运算 [liang4 zi3 yun4 suan4] /(Tw) quantum computing/
 量子阱 量子阱 [liang4 zi3 jing3] /(physics) quantum well/
 量子電動力學 量子电动力学 [liang4 zi3 dian4 dong4 li4 xue2] /quantum electrodynamics QED/
+量子電腦 量子电脑 [liang4 zi3 dian4 nao3] /quantum computer/
 量尺寸 量尺寸 [liang2 chi3 cun4] /to take sb's measurements/
 量度 量度 [liang2 du4] /to measure/measurement/
 量才錄用 量才录用 [liang4 cai2 lu4 yong4] /to assess sb's capabilities and employ him accordingly (idiom); to employ sb competent for the task/
@@ -111446,7 +111490,6 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 金合歡 金合欢 [jin1 he2 huan1] /acacia/
 金喉擬啄木鳥 金喉拟啄木鸟 [jin1 hou2 ni3 zhuo2 mu4 niao3] /(bird species of China) golden-throated barbet (Psilopogon franklinii)/
 金器 金器 [jin1 qi4] /article made of gold/
-金國汗 金国汗 [Jin1 guo2 han2] /the Later Jin dynasty (from 1616-)/the Manchu khanate or kingdom that took over as the Qing dynasty in 1644/
 金圓券 金圆券 [jin1 yuan2 quan4] /currency issued by Nationalist Government in 1948/
 金城江 金城江 [Jin1 cheng2 jiang1] /see 金城江區|金城江区[Jin1 cheng2 jiang1 Qu1]/
 金城江區 金城江区 [Jin1 cheng2 jiang1 Qu1] /Jinchengjiang, a district of Hechi City 河池市[He2 chi2 Shi4], Guangxi/
@@ -111468,6 +111511,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 金字 金字 [jin1 zi4] /gold lettering/gold characters/
 金字塔 金字塔 [jin1 zi4 ta3] /pyramid (building or structure)/
 金字塔式 金字塔式 [jin1 zi4 ta3 shi4] /downward-facing dog (yoga pose)/
+金字招牌 金字招牌 [jin1 zi4 zhao1 pai2] /(idiom) reputable brand; trusted name/
 金宇中 金宇中 [Jin1 Yu3 zhong1] /Kim Woo-jung (1936-), Korean businessman and founder of the Daewoo Group/
 金安 金安 [Jin1 an1] /see 金安區|金安区[Jin1 an1 Qu1]/
 金安區 金安区 [Jin1 an1 Qu1] /Jin'an, a district of Lu'an City 六安市[Lu4 an1 Shi4], Anhui/
@@ -113101,7 +113145,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 鐵絲 铁丝 [tie3 si1] /iron wire/CL:根[gen1]/subway enthusiast (abbr. for 地鐵粉絲|地铁粉丝[di4 tie3 fen3 si1])/railway enthusiast (abbr. for 鐵路粉絲|铁路粉丝[tie3 lu4 fen3 si1])/
 鐵絲網 铁丝网 [tie3 si1 wang3] /wire netting/CL:道[dao4]/
 鐵罐 铁罐 [tie3 guan4] /metal pot/
-鐵腕 铁腕 [tie3 wan4] /iron fist (of the state)/
+鐵腕 铁腕 [tie3 wan4] /iron hand; iron fist/iron-fisted rule/
 鐵菱 铁菱 [tie3 ling2] /(military) caltrop (spiky metal device laid on the ground to create a hazard for enemy horses or troops in ancient times)/
 鐵菱角 铁菱角 [tie3 ling2 jiao3] /see 鐵菱|铁菱[tie3 ling2]/
 鐵蒺藜 铁蒺藜 [tie3 ji2 li5] /(military) caltrop/
@@ -115071,7 +115115,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 阿飛 阿飞 [a1 fei1] /hoodlum/hooligan/young rowdy/
 阿魏 阿魏 [a1 wei4] /Ferula resin (used in TCM)/Resina Ferulae/
 阿魯巴 阿鲁巴 [A1 lu3 ba1] /Aruba, island in the Caribbean, a self-governing part of the Netherlands/
-阿魯巴 阿鲁巴 [a1 lu3 ba1] /(Tw) (slang) a prank, prevalent in Chinese schools and known as "happy corner" in Hong Kong, in which several people carry a victim with his legs spread open, bringing his groin up against a pole or tree trunk/
+阿魯巴 阿鲁巴 [a1 lu3 ba1] /(Tw) (slang) prank in which the victim is lifted by several people and struck crotch-first against a pole or similar object with legs spread apart (known as "happy corner" in Hong Kong)/
 阿魯科爾沁 阿鲁科尔沁 [A1 lu3 ke1 er3 qin4] /Ar Horqin banner or Aru Khorchin khoshuu in Chifeng 赤峰[Chi4 feng1], Inner Mongolia/
 阿魯科爾沁旗 阿鲁科尔沁旗 [A1 lu3 ke1 er3 qin4 qi2] /Ar Horqin banner or Aru Khorchin khoshuu in Chifeng 赤峰[Chi4 feng1], Inner Mongolia/
 阿魯納恰爾邦 阿鲁纳恰尔邦 [A1 lu3 na4 qia4 er3 bang1] /Arunachal Pradesh, a state of India in the northeast of the country, occupying an area claimed by China in an ongoing sovereignty dispute/
@@ -116048,6 +116092,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 隹 隹 [zhui1] /short-tailed bird/
 隻 只 [zhi1] /classifier for birds and certain animals, one of a pair, some utensils, vessels etc/
 隻字不提 只字不提 [zhi1 zi4 bu4 ti2] /(idiom) to say not a single word about it/
+隻手遮天 只手遮天 [zhi1 shou3 zhe1 tian1] /see 一手遮天[yi1 shou3 zhe1 tian1]/
 隻眼獨具 只眼独具 [zhi1 yan3 du2 ju4] /see 獨具隻眼|独具只眼[du2 ju4 zhi1 yan3]/
 隻言片語 只言片语 [zhi1 yan2 pian4 yu3] /(idiom) just a word or two; a few isolated phrases/
 隻身 只身 [zhi1 shen1] /alone; by oneself/
@@ -116415,6 +116460,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 雙塔區 双塔区 [Shuang1 ta3 Qu1] /Shuangta, a district of Chaoyang City 朝陽市|朝阳市[Chao2 yang2 Shi4], Liaoning/
 雙套 双套 [shuang1 tao4] /double set/diploid/
 雙子 双子 [Shuang1 zi3] /Gemini (star sign)/
+雙子塔 双子塔 [shuang1 zi3 ta3] /twin towers/
 雙子座 双子座 [Shuang1 zi3 zuo4] /Gemini (constellation and sign of the zodiac)/
 雙子星 双子星 [shuang1 zi3 xing1] /(astronomy) binary star/(fig.) two prominent entities regarded as a pair (often complementary or in rivalry)/
 雙子葉 双子叶 [shuang1 zi3 ye4] /dicotyledon (plant family distinguished by two embryonic leaves, includes daisies, broadleaved trees, herbaceous plants)/
@@ -116990,6 +117036,8 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 雪球 雪球 [xue3 qiu2] /snowball/
 雪白 雪白 [xue3 bai2] /snow white/
 雪白菇 雪白菇 [xue3 bai2 gu1] /white beech mushroom (Hypsizygus tessellatus, cultivated white variety)/
+雪盲 雪盲 [xue3 mang2] /snow blindness/
+雪盲症 雪盲症 [xue3 mang2 zheng4] /(medicine) snow blindness/
 雪碧 雪碧 [Xue3 bi4] /Sprite (soft drink)/
 雪種 雪种 [xue3 zhong3] /refrigerant/
 雪糕 雪糕 [xue3 gao1] /ice cream bar; ice cream popsicle/
@@ -119637,14 +119685,14 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 顧野王 顾野王 [Gu4 Ye3 wang2] /Gu Yewang (519-581), historian and an interpreter of classical texts, editor of Yupian 玉篇[Yu4 pian1]/
 顫 颤 [chan4] /to tremble/to shiver/to shake/to vibrate/Taiwan pr. [zhan4]/
 顫動 颤动 [chan4 dong4] /to vibrate/to quiver/
-顫巍 颤巍 [chan4 wei1] /see 顫巍巍|颤巍巍[chan4 wei1 wei1]/
-顫巍巍 颤巍巍 [chan4 wei1 wei1] /trembling/swaying/flickering/tottering/faltering/
+顫巍巍 颤巍巍 [chan4 wei1 wei1] /trembling; tottering/
 顫慄 颤栗 [zhan4 li4] /variant of 戰慄|战栗[zhan4 li4]/
 顫抖 颤抖 [chan4 dou3] /to shudder/to shiver/to shake/to tremble/
 顫抖不已 颤抖不已 [chan4 dou3 bu4 yi3] /to shake like a leaf (idiom)/
 顫聲 颤声 [chan4 sheng1] /trill (of voice)/see also 顫聲|颤声[zhan4 sheng1]/
 顫聲 颤声 [zhan4 sheng1] /trembling voice/see also 顫聲|颤声[chan4 sheng1]/
 顫音 颤音 [chan4 yin1] /vibrato (of stringed instrument)/trill (in phonetics)/
+顫顫巍巍 颤颤巍巍 [chan4 chan5 wei1 wei1] /(idiom) trembling; tottering/
 顬 颥 [ru2] /see 顳顬|颞颥, temple (the sides of human head)/
 顯 显 [xian3] /to make visible/to reveal/prominent/conspicuous/(prefix) phanero-/
 顯像 显像 [xian3 xiang4] /to form a picture/to develop a photo/to visualize/
@@ -119999,7 +120047,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 飛機 飞机 [fei1 ji1] /airplane/CL:架[jia4]/
 飛機場 飞机场 [fei1 ji1 chang3] /airport/(slang) flat chest/CL:處|处[chu4]/
 飛機失事 飞机失事 [fei1 ji1 shi1 shi4] /plane crash/
-飛機師 飞机师 [fei1 ji1 shi1] /pilot/aviator/
+飛機師 飞机师 [fei1 ji1 shi1] /aircraft pilot; aviator/
 飛機杯 飞机杯 [fei1 ji1 bei1] /male masturbator (sex toy); artificial vagina/
 飛機票 飞机票 [fei1 ji1 piao4] /air ticket/CL:張|张[zhang1]/
 飛機雲 飞机云 [fei1 ji1 yun2] /contrail/
@@ -120043,7 +120091,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 飛蝗 飞蝗 [fei1 huang2] /flying locusts/
 飛蟲 飞虫 [fei1 chong2] /flying insect/winged insect/
 飛行 飞行 [fei1 xing2] /to fly; flight/
-飛行員 飞行员 [fei1 xing2 yuan2] /pilot/aviator/
+飛行員 飞行员 [fei1 xing2 yuan2] /aircraft pilot; aviator/
 飛行器 飞行器 [fei1 xing2 qi4] /flying craft (airplane, drone, missile, balloon, spacecraft, satellite etc)/
 飛行棋 飞行棋 [fei1 xing2 qi2] /aeroplane chess (a Chinese board game)/
 飛行模式 飞行模式 [fei1 xing2 mo2 shi4] /airplane mode (on an electronic device)/
@@ -122287,7 +122335,7 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 高腳杯 高脚杯 [gao1 jiao3 bei1] /goblet/
 高腳椅 高脚椅 [gao1 jiao3 yi3] /tall chair; bar stool/(child's) high chair/
 高致病性 高致病性 [gao1 zhi4 bing4 xing4] /highly pathenogenic/
-高興 高兴 [gao1 xing4] /happy/glad/willing (to do sth)/in a cheerful mood/
+高興 高兴 [gao1 xing4] /happy; glad; cheerful/to like (doing sth); to feel like (doing sth)/
 高舉 高举 [gao1 ju3] /to lift up/to hold high/
 高舉遠蹈 高举远蹈 [gao1 ju3 yuan3 dao3] /to leave office for a high and distant place (idiom); to retire and place oneself above the fray/
 高良薑 高良姜 [gao1 liang2 jiang1] /Thai ginger/lesser galangale (Kaempferia galanga)/
@@ -125499,8 +125547,9 @@ word姐 word姐 [w o r d jie3] /my big sister (Internet slang version of 我的�
 龜 龟 [jun1] /variant of 皸|皲[jun1]/
 龜 龟 [qiu1] /used in 龜茲|龟兹[Qiu1 ci2]/
 龜兒子 龟儿子 [gui1 er2 zi5] /(coll.) bastard/son of a bitch/
-龜公 龟公 [gui1 gong1] /pimp/
+龜公 龟公 [gui1 gong1] /(historical) male servant in a brothel/
 龜友 龟友 [gui1 you3] /turtle enthusiast/
+龜奴 龟奴 [gui1 nu2] /(historical) male servant in a brothel/
 龜孫子 龟孙子 [gui1 sun1 zi5] /(coll.) son of a bitch/bastard/
 龜尾市 龟尾市 [Gui1 wei3 Shi4] /Gumi, city in North Gyeongsang Province, South Korea/
 龜息 龟息 [gui1 xi1] /(Daoism, qigong etc) to breathe extremely slowly and faintly, in imitation of a turtle/(fig.) to remain in a state of minimal activity/
